@@ -1,0 +1,7 @@
+{
+  "name": "Chinese Pronunciation Practice (bản hoàn chỉnh)",
+  "description": "An interactive application to practice Chinese pronunciation based on the Hanyu Jiaocheng textbook. Users can listen to standard pronunciations, record their own voice, and receive AI-powered feedback and scores.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
